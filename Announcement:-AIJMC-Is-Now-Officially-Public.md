@@ -1,0 +1,2 @@
+## Message from JuniorThanh
+It's safe to say that after three months of designing, building, and developing the AIJMC project, I was finally able to publish the source code, as well as the related GitHub projects. While the results may not be perfect or surprising, overall, it was a process I'm very proud of and successful.
